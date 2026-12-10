@@ -1,1 +1,1 @@
-Captain reporting protocol, subagent rules, the works.
+Captain reporting protocol, subagent rules, the works, the full thing.
